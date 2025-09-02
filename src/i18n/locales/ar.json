@@ -1,0 +1,200 @@
+{
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "clear": "مسح",
+    "apply": "تطبيق",
+    "close": "إغلاق",
+    "next": "التالي",
+    "previous": "السابق",
+    "home": "الرئيسية",
+    "about": "حولنا",
+    "contact": "اتصل بنا",
+    "faq": "الأسئلة الشائعة",
+    "terms": "الشروط والأحكام",
+    "privacy": "سياسة الخصوصية"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "categories": "الفئات",
+    "about": "حولنا",
+    "contact": "اتصل بنا",
+    "cart": "السلة",
+    "account": "الحساب",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "logout": "تسجيل الخروج"
+  },
+  "hero": {
+    "title": "زهور جميلة لكل مناسبة",
+    "subtitle": "زهور طازجة مختارة بعناية توصل إلى باب منزلك",
+    "cta": "تسوق الآن",
+    "features": {
+      "fresh": "طازجة دائماً",
+      "delivery": "توصيل سريع",
+      "quality": "جودة عالية"
+    }
+  },
+  "products": {
+    "title": "منتجاتنا",
+    "viewAll": "عرض جميع المنتجات",
+    "addToCart": "أضف للسلة",
+    "quickView": "عرض سريع",
+    "outOfStock": "غير متوفر",
+    "inStock": "متوفر",
+    "price": "السعر",
+    "category": "الفئة",
+    "description": "الوصف",
+    "reviews": "التقييمات",
+    "rating": "التقييم",
+    "noProducts": "لم يتم العثور على منتجات",
+    "filters": {
+      "priceRange": "نطاق السعر",
+      "category": "الفئة",
+      "availability": "التوفر",
+      "sortBy": "ترتيب حسب",
+      "newest": "الأحدث",
+      "oldest": "الأقدم",
+      "priceLowToHigh": "السعر: من الأقل للأعلى",
+      "priceHighToLow": "السعر: من الأعلى للأقل",
+      "popular": "الأكثر شعبية"
+    }
+  },
+  "cart": {
+    "title": "سلة التسوق",
+    "empty": "سلتك فارغة",
+    "continueShopping": "متابعة التسوق",
+    "checkout": "الدفع",
+    "total": "المجموع",
+    "subtotal": "المجموع الفرعي",
+    "quantity": "الكمية",
+    "remove": "إزالة",
+    "update": "تحديث",
+    "itemsCount": "{{count}} عنصر",
+    "itemsCount_plural": "{{count}} عناصر"
+  },
+  "checkout": {
+    "title": "الدفع",
+    "customerInfo": "معلومات العميل",
+    "shippingAddress": "عنوان الشحن",
+    "paymentMethod": "طريقة الدفع",
+    "orderSummary": "ملخص الطلب",
+    "placeOrder": "تأكيد الطلب",
+    "processing": "جاري المعالجة...",
+    "success": "تم تأكيد الطلب بنجاح!",
+    "error": "فشل في تأكيد الطلب",
+    "fields": {
+      "firstName": "الاسم الأول",
+      "lastName": "اسم العائلة",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "address": "العنوان",
+      "city": "المدينة",
+      "postalCode": "الرمز البريدي",
+      "country": "البلد"
+    },
+    "payment": {
+      "creditCard": "بطاقة ائتمان",
+      "cashOnDelivery": "الدفع عند الاستلام",
+      "bankTransfer": "تحويل بنكي"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "تسجيل الدخول",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "submit": "تسجيل الدخول",
+      "forgotPassword": "نسيت كلمة المرور؟",
+      "noAccount": "ليس لديك حساب؟",
+      "signUp": "إنشاء حساب"
+    },
+    "register": {
+      "title": "إنشاء حساب",
+      "firstName": "الاسم الأول",
+      "lastName": "اسم العائلة",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "submit": "إنشاء حساب",
+      "hasAccount": "لديك حساب بالفعل؟",
+      "signIn": "تسجيل الدخول"
+    },
+    "profile": {
+      "title": "ملفي الشخصي",
+      "personalInfo": "المعلومات الشخصية",
+      "orderHistory": "تاريخ الطلبات",
+      "addresses": "العناوين",
+      "preferences": "التفضيلات"
+    }
+  },
+  "categories": {
+    "roses": "الورود",
+    "tulips": "التوليب",
+    "lilies": "الزنابق",
+    "orchids": "الأوركيد",
+    "sunflowers": "عباد الشمس",
+    "bouquets": "باقات",
+    "arrangements": "تنسيقات",
+    "plants": "نباتات"
+  },
+  "footer": {
+    "company": "الشركة",
+    "customerService": "خدمة العملاء",
+    "followUs": "تابعنا",
+    "newsletter": {
+      "title": "النشرة الإخبارية",
+      "subtitle": "اشترك للحصول على تحديثات حول المنتجات والعروض الجديدة",
+      "placeholder": "أدخل بريدك الإلكتروني",
+      "subscribe": "اشتراك"
+    },
+    "contact": {
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "whatsapp": "واتساب",
+      "address": "العنوان"
+    },
+    "links": {
+      "about": "حولنا",
+      "contact": "اتصل بنا",
+      "faq": "الأسئلة الشائعة",
+      "terms": "الشروط والأحكام",
+      "privacy": "سياسة الخصوصية",
+      "shipping": "معلومات الشحن",
+      "returns": "الإرجاع"
+    },
+    "copyright": "© 2024 متجر الزهور. جميع الحقوق محفوظة."
+  },
+  "testimonials": {
+    "title": "ماذا يقول عملاؤنا",
+    "subtitle": "اقرأ تقييمات عملائنا الراضين"
+  },
+  "contact": {
+    "title": "اتصل بنا",
+    "subtitle": "تواصل معنا",
+    "form": {
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "subject": "الموضوع",
+      "message": "الرسالة",
+      "send": "إرسال الرسالة"
+    },
+    "info": {
+      "address": "العنوان",
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "hours": "ساعات العمل"
+    }
+  }
+}
+

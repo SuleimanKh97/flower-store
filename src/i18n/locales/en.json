@@ -1,0 +1,201 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "clear": "Clear",
+    "apply": "Apply",
+    "close": "Close",
+    "next": "Next",
+    "previous": "Previous",
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy"
+  },
+  "navigation": {
+    "home": "Home",
+    "products": "Products",
+    "categories": "Categories",
+    "about": "About Us",
+    "contact": "Contact",
+    "cart": "Cart",
+    "account": "Account",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "wishlist": "Wishlist"
+  },
+  "hero": {
+    "title": "Beautiful Flowers for Every Occasion",
+    "subtitle": "Fresh, handpicked flowers delivered to your doorstep",
+    "cta": "Shop Now",
+    "features": {
+      "fresh": "Always Fresh",
+      "delivery": "Fast Delivery",
+      "quality": "Premium Quality"
+    }
+  },
+  "products": {
+    "title": "Our Products",
+    "viewAll": "View All Products",
+    "addToCart": "Add to Cart",
+    "quickView": "Quick View",
+    "outOfStock": "Out of Stock",
+    "inStock": "In Stock",
+    "price": "Price",
+    "category": "Category",
+    "description": "Description",
+    "reviews": "Reviews",
+    "rating": "Rating",
+    "noProducts": "No products found",
+    "filters": {
+      "priceRange": "Price Range",
+      "category": "Category",
+      "availability": "Availability",
+      "sortBy": "Sort By",
+      "newest": "Newest",
+      "oldest": "Oldest",
+      "priceLowToHigh": "Price: Low to High",
+      "priceHighToLow": "Price: High to Low",
+      "popular": "Most Popular"
+    }
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "checkout": "Checkout",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "quantity": "Quantity",
+    "remove": "Remove",
+    "update": "Update",
+    "itemsCount": "{{count}} item",
+    "itemsCount_plural": "{{count}} items"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "customerInfo": "Customer Information",
+    "shippingAddress": "Shipping Address",
+    "paymentMethod": "Payment Method",
+    "orderSummary": "Order Summary",
+    "placeOrder": "Place Order",
+    "processing": "Processing...",
+    "success": "Order placed successfully!",
+    "error": "Failed to place order",
+    "fields": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "city": "City",
+      "postalCode": "Postal Code",
+      "country": "Country"
+    },
+    "payment": {
+      "creditCard": "Credit Card",
+      "cashOnDelivery": "Cash on Delivery",
+      "bankTransfer": "Bank Transfer"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Login",
+      "forgotPassword": "Forgot Password?",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign Up"
+    },
+    "register": {
+      "title": "Create Account",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Create Account",
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign In"
+    },
+    "profile": {
+      "title": "My Profile",
+      "personalInfo": "Personal Information",
+      "orderHistory": "Order History",
+      "addresses": "Addresses",
+      "preferences": "Preferences"
+    }
+  },
+  "categories": {
+    "roses": "Roses",
+    "tulips": "Tulips",
+    "lilies": "Lilies",
+    "orchids": "Orchids",
+    "sunflowers": "Sunflowers",
+    "bouquets": "Bouquets",
+    "arrangements": "Arrangements",
+    "plants": "Plants"
+  },
+  "footer": {
+    "company": "Company",
+    "customerService": "Customer Service",
+    "followUs": "Follow Us",
+    "newsletter": {
+      "title": "Newsletter",
+      "subtitle": "Subscribe to get updates on new products and offers",
+      "placeholder": "Enter your email",
+      "subscribe": "Subscribe"
+    },
+    "contact": {
+      "phone": "Phone",
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "address": "Address"
+    },
+    "links": {
+      "about": "About Us",
+      "contact": "Contact",
+      "faq": "FAQ",
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "shipping": "Shipping Info",
+      "returns": "Returns"
+    },
+    "copyright": "© 2024 Flower Store. All rights reserved."
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+    "subtitle": "Read reviews from our satisfied customers"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with us",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message"
+    },
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Business Hours"
+    }
+  }
+}
+
